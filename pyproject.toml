@@ -1,0 +1,12 @@
+[project]
+name = "drive-data-analyst"
+version = "0.1.0"
+description = "Agent analyste de données conversationnel : PDF Google Drive -> réponses chiffrées en langage naturel."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.2.0,<1.3",
+    "pandas>=2.0",
+]
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
